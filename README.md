@@ -19,7 +19,7 @@ processes it as usual.
 
 ## Requirements
 
-- Kirby 5.2+, Kirby 6, or Kirby 7
+- Kirby 5.2+ or Kirby 6
 - PHP 8.2 to 8.5
 - [ImageMagick](https://imagemagick.org/) (the `convert` binary) available on
   the server, and `exec()` not disabled via `disable_functions`
