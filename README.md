@@ -1,5 +1,7 @@
 # sRGB Thumbs
 
+![Keeps the correct colors of photos with a non-sRGB color profile when Kirby generates thumbnails](headerimage.png)
+
 Keeps the correct colors of photos with a non-sRGB color profile (e.g.
 ProPhoto RGB, Adobe RGB, Display P3 — common in camera RAWs and photos
 exported from recent iPhones) when Kirby generates thumbnails.
