@@ -25,7 +25,8 @@
         "getkirby/composer-installer": "^1.2"
     },
     "require-dev": {
-        "getkirby/cms": "^5.2 || ^6.0"
+        "getkirby/cms": "^5.2 || ^6.0",
+        "phpunit/phpunit": "^11.0"
     },
     "autoload": {
         "psr-4": {
@@ -40,5 +41,13 @@
     },
     "extra": {
         "kirby-plugin-path": "site/plugins"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Kdjfs\\SrgbThumbs\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
     }
 }
