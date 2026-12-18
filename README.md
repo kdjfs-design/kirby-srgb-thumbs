@@ -4,6 +4,9 @@
 
 [![Deutsche Fassung](https://img.shields.io/badge/Lang-DE-D2AA26?style=for-the-badge&labelColor=555555)](README.de.md)
 
+[![Latest version](https://img.shields.io/packagist/v/kdjfs/srgb-thumbs?style=for-the-badge&labelColor=555555)](https://packagist.org/packages/kdjfs/srgb-thumbs)
+[![License](https://img.shields.io/packagist/l/kdjfs/srgb-thumbs?style=for-the-badge&labelColor=555555)](LICENSE)
+
 Keeps the correct colors of photos with a non-sRGB color profile (e.g.
 ProPhoto RGB, Adobe RGB, Display P3 — common in camera RAWs and photos
 exported from recent iPhones) when Kirby generates thumbnails.
