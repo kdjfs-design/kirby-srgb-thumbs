@@ -3,7 +3,9 @@
 ![Schriftzug „sRGB Thumbs in Kirby CMS“ mit dem Kirby-Logo auf einem Farbverlauf — hält die richtigen Farben von Fotos mit fremdem Farbprofil beim Erzeugen von Thumbnails](headerimage.de.png)
 
 [![English version](https://img.shields.io/badge/Lang-EN-D2AA26?style=for-the-badge&labelColor=555555)](https://github.com/kdjfs-design/kirby-srgb-thumbs/blob/main/README.md)
-[![GitHub](https://img.shields.io/badge/GitHub-kirby--srgb--thumbs-181717?style=for-the-badge&labelColor=555555&logo=github)](https://github.com/kdjfs-design/kirby-srgb-thumbs)
+
+[![Aktuelle Version](https://img.shields.io/packagist/v/kdjfs/srgb-thumbs?style=for-the-badge&labelColor=555555)](https://packagist.org/packages/kdjfs/srgb-thumbs)
+[![Lizenz](https://img.shields.io/packagist/l/kdjfs/srgb-thumbs?style=for-the-badge&labelColor=555555)](LICENSE)
 
 Hält die richtigen Farben von Fotos mit fremdem Farbprofil, wenn Kirby
 Thumbnails erzeugt.
@@ -33,10 +35,18 @@ Warnung erscheint dafür nicht.
 
 ## Installation
 
-Das Repository [kdjfs-design/kirby-srgb-thumbs](https://github.com/kdjfs-design/kirby-srgb-thumbs)
-als Verzeichnis `site/plugins/srgb-thumbs/` ablegen (Download oder `git clone`). Die Klassen lädt das
-Plugin selbst, ein Autoloader ist nicht nötig. Eine Einstellung ist nicht
-erforderlich.
+**Mit Composer**
+
+    composer require kdjfs/srgb-thumbs
+
+Der `getkirby/composer-installer` legt das Plugin nach `site/plugins/` ab.
+
+**Ohne Composer**
+
+Das Verzeichnis nach `site/plugins/srgb-thumbs/` kopieren. Die Klassen lädt das
+Plugin selbst, ein Autoloader ist nicht nötig.
+
+Eine Einstellung ist nicht erforderlich.
 
 ## Optionen
 
@@ -78,4 +88,4 @@ skaliert Kirby wie gewohnt.
 
 ## Lizenz
 
-MIT — siehe [LICENSE](https://github.com/kdjfs-design/kirby-srgb-thumbs/blob/main/LICENSE).
+MIT — siehe [LICENSE](LICENSE).
