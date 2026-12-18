@@ -1,6 +1,6 @@
 # sRGB Thumbs für Kirby
 
-![Schriftzug „sRGB Thumbs in Kirby CMS“ mit dem Kirby-Logo auf einem Farbverlauf — hält die richtigen Farben von Fotos mit fremdem Farbprofil beim Erzeugen von Thumbnails](headerimage.png)
+![Schriftzug „sRGB Thumbs in Kirby CMS“ mit dem Kirby-Logo auf einem Farbverlauf — hält die richtigen Farben von Fotos mit fremdem Farbprofil beim Erzeugen von Thumbnails](headerimage.de.png)
 
 [![English version](https://img.shields.io/badge/Lang-EN-D2AA26?style=for-the-badge&labelColor=555555)](https://github.com/kdjfs-design/kirby-srgb-thumbs/blob/main/README.md)
 [![GitHub](https://img.shields.io/badge/GitHub-kirby--srgb--thumbs-181717?style=for-the-badge&labelColor=555555&logo=github)](https://github.com/kdjfs-design/kirby-srgb-thumbs)
