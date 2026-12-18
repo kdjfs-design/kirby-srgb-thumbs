@@ -5,6 +5,7 @@
 [![English version](https://img.shields.io/badge/Lang-EN-D2AA26?style=for-the-badge&labelColor=555555)](https://github.com/kdjfs-design/kirby-srgb-thumbs/blob/main/README.md)
 
 [![Aktuelle Version](https://img.shields.io/packagist/v/kdjfs/srgb-thumbs?style=for-the-badge&labelColor=555555)](https://packagist.org/packages/kdjfs/srgb-thumbs)
+[![Tests](https://img.shields.io/github/actions/workflow/status/kdjfs-design/kirby-srgb-thumbs/tests.yml?style=for-the-badge&labelColor=555555&label=Tests)](https://github.com/kdjfs-design/kirby-srgb-thumbs/actions/workflows/tests.yml)
 [![Lizenz](https://img.shields.io/packagist/l/kdjfs/srgb-thumbs?style=for-the-badge&labelColor=555555)](LICENSE)
 
 Hält die richtigen Farben von Fotos mit fremdem Farbprofil, wenn Kirby
